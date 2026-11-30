@@ -1,6 +1,25 @@
+:is(table *):not([here], [PageLinks]){
+
+}
 .PageLinks{
     background-color: deepskyblue;
+    border:5px blue;
 }
 #here{
-    background-color: lightskyblue;
+    background-color: aqua;
 }
+.blog {
+    border: 1px black solid
+}
+    #youtube{
+    background-color: red;
+}
+    #scratch{
+        background-color: orange
+    }
+    #twitch{
+        background-color: mediumpurple
+    }
+    .PageLinks a:hover{
+        background-color: lightskyblue;
+    }
